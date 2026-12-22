@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 
+import erdwacht from "@/public/projekte/erdwacht.png";
 import uncuttvApp from "@/public/projekte/uncuttv-app.png";
 import uncuttvShop from "@/public/projekte/uncuttv-shop.png";
 import phils from "@/public/projekte/phils.png";
@@ -15,11 +16,27 @@ export type Projekt = {
   technologien: string[];
   bild: StaticImageData;
   alt: string;
+  /** Adresse des Projekts. Ist sie gesetzt, verweist der Titel dorthin. */
+  url?: string;
+  /** Kleine Zeile unter den Technologien. */
+  hinweis?: string;
   /** Sehr breite Aufnahmen (Dubtrix, 3:1) bekommen einen Block ueber die volle Breite. */
   breit?: boolean;
 };
 
 export const PROJEKTE: Projekt[] = [
+  {
+    slug: "erdwacht",
+    titel: "erdwacht.at",
+    untertitel: "Erdbebensystem für Tirol",
+    beschreibung:
+      "Eigenes Erdbebennetz für Tirol ohne eigene Hardware. Das System hört rund um die Uhr auf öffentliche Messstationen in Tirol und den Nachbarländern, erkennt Beben meist innerhalb von ein bis zwei Minuten und zeigt sie live auf der Website und in den Apps. Offizielle Meldungen und eigene Erkennungen sind klar getrennt, unsichere Treffer werden als unsicher markiert. Die Apps für iPhone und Android schicken eine Benachrichtigung, wenn ein Beben spürbar war, wahlweise ab Stärke 2,5, 3 oder 4. Ausgerollt wird über GitHub Actions auf einen Kubernetes-Cluster, vor jedem Rollout läuft automatisch eine Datenbanksicherung.",
+    technologien: ["Java", "Spring Boot", "PostgreSQL", "Kubernetes", "React Native"],
+    bild: erdwacht,
+    alt: "Startseite von erdwacht.at mit der Lage in Tirol und den letzten Beben",
+    url: "https://erdwacht.at",
+    hinweis: "Apps für iOS und Android in Kürze im App Store und bei Google Play",
+  },
   {
     slug: "phils",
     titel: "phils.at",

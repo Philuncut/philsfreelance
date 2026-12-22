@@ -71,7 +71,18 @@ function Text({ projekt }: { projekt: Projekt }) {
         {projekt.untertitel}
       </p>
       <h3 className="mt-3 text-[clamp(1.75rem,3.2vw,2.75rem)] font-bold tracking-[-0.02em] text-balance">
-        {projekt.titel}
+        {projekt.url ? (
+          <a
+            href={projekt.url}
+            target="_blank"
+            rel="noopener"
+            className="underline-offset-[0.18em] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+          >
+            {projekt.titel}
+          </a>
+        ) : (
+          projekt.titel
+        )}
       </h3>
       <p className="mt-4 max-w-[52ch] text-[clamp(0.95rem,1.3vw,1.125rem)] text-pretty text-muted leading-relaxed">
         {projekt.beschreibung}
@@ -86,6 +97,9 @@ function Text({ projekt }: { projekt: Projekt }) {
           </li>
         ))}
       </ul>
+      {projekt.hinweis ? (
+        <p className="mt-4 text-sm text-muted">{projekt.hinweis}</p>
+      ) : null}
     </>
   );
 }
@@ -105,11 +119,11 @@ for (const projekt of PROJEKTE) {
 }
 
 /*
- * Zwei Projekte stehen offen, der Rest liegt hinter dem Aufklapper. Bewusst
+ * Drei Projekte stehen offen, der Rest liegt hinter dem Aufklapper. Bewusst
  * ueber die Slugs und nicht ueber die ersten beiden Eintraege: so aendert ein
  * Umsortieren in projekte.ts nicht stillschweigend, was sichtbar ist.
  */
-const OFFEN = new Set(["phils", "uncuttv-app"]);
+const OFFEN = new Set(["erdwacht", "phils", "uncuttv-app"]);
 const SICHTBAR = PROJEKTE.filter((projekt) => OFFEN.has(projekt.slug));
 const WEITERE = PROJEKTE.filter((projekt) => !OFFEN.has(projekt.slug));
 
