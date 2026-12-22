@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Philipp Gassner — Next.js Entwicklung & Post Production",
+  title: "Philipp Gasser — Next.js Entwicklung & Post Production",
   description:
     "Streaming-Plattformen, Web-Anwendungen und Post Production aus einer Hand.",
 };
