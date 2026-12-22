@@ -46,6 +46,7 @@ export const PROJEKTE: Projekt[] = [
     technologien: ["Next.js", "React", "TypeScript", "PostgreSQL", "Stripe"],
     bild: phils,
     alt: "Startseite von phils.at mit Speisekarte und Bestellfunktion",
+    url: "https://phils.at",
   },
   {
     slug: "uncuttv-app",
@@ -56,6 +57,7 @@ export const PROJEKTE: Projekt[] = [
     technologien: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
     bild: uncuttvApp,
     alt: "Filmdetailseite der Streaming-Plattform uncuttv.app mit Abspielen-Schaltfläche und Beschreibung",
+    url: "https://uncuttv.app",
   },
   {
     slug: "dubtrix",
