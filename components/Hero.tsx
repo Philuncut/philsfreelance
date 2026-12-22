@@ -132,7 +132,7 @@ export function Hero() {
         </h1>
 
         <p className="mt-6 max-w-[46ch] text-[clamp(0.95rem,1.5vw,1.25rem)] text-pretty text-muted leading-relaxed tracking-[0.02em] animate-hero-rise [animation-delay:260ms] md:max-w-[58ch]">
-          React, Next.js, Electron, Flutter und vieles mehr. Über 20 Jahre
+          Java, Spring Boot, React, Next.js, Electron und vieles mehr. Über 20 Jahre
           Erfahrung in Web, Grafik und Bewegtbild.
         </p>
 

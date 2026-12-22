@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { Fusszeile } from "@/components/Fusszeile";
 
 export const metadata: Metadata = {
-  title: "Impressum — Philipp Gasser",
+  title: "Impressum | Philipp Gasser",
   description:
     "Offenlegung nach § 5 E-Commerce-Gesetz und § 25 Mediengesetz.",
 };
